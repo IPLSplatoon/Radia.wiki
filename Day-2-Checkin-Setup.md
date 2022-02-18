@@ -26,3 +26,9 @@ This will assign the team `Kraken United` to Alpha bracket
 ```
 !checkin a a "Kraken United"
 ```
+
+## Set ID
+If the bot restarts mid after a `load` has taken place you can manually set the ID to use.
+```
+!checkin setid
+```
