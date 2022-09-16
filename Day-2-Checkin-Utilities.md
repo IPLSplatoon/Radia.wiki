@@ -14,11 +14,11 @@ To list all teams checked in or list by bracket you can use the following comman
 Manually check in a team as staff.
 
 ```
-!checkin {name/mention}
+!checkin {name/~~mention~~}
 ```
 
 - *Team names need to be encapsulated `"` if the team name has spaces*
-- *Discord Mentions are for the assigned captain with the bracket role*
+- ~~*Discord Mentions are for the assigned captain with the bracket role*~~ (Currently Broken)
 
 ## Remove team's ability to check-in
 Unassign the role from a team and remove their bracket role
