@@ -14,7 +14,7 @@ To list all teams checked in or list by bracket you can use the following comman
 Manually check in a team as staff.
 
 ```
-!checkin {name/~~mention~~}
+!checkin {name}
 ```
 
 - *Team names need to be encapsulated `"` if the team name has spaces*
